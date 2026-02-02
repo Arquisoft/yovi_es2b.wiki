@@ -1,1 +1,0 @@
-Inicio de la Wiki del proyecto yovi_es2b
