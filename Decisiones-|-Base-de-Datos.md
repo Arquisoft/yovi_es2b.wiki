@@ -12,4 +12,4 @@ Tenemos que elegir entre MongoDB (base de datos no relacional) y PostreSQL (base
 * Más fácil de aprender desde 0
 
 
-
+Hemos decidido usar MongoDB, por lo que tendremos que aprender a usarlo. 
