@@ -12,4 +12,6 @@ Tenemos que elegir entre MongoDB (base de datos no relacional) y PostreSQL (base
 * Más fácil de aprender desde 0
 
 
-Hemos decidido usar MongoDB, por lo que tendremos que aprender a usarlo. 
+Hemos decidido usar MongoDB, por lo que tendremos que una serie de consecuencias:
+- Todos debemos aprender a usar la base de datos desde 0, ya que ninguno lo ha usado
+- Al ser no relacional, hay que tener en cuenta que tenemos que asegurarnos de la integridad (sin repeticiones, estados invalidos, ...) manualmente, y no automáticamente
