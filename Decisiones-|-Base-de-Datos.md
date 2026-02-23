@@ -1,6 +1,6 @@
 Tenemos que elegir entre MongoDB (base de datos no relacional) y PostreSQL (base de datos relacional)
 
-## BENEFICIOS DE BBDD RELACIONALES
+## BENEFICIOS DE POSTGRESQL
 * Más robusta
 * Experiencia previa (no en específico con PostgreSQL)
 * Integridad
