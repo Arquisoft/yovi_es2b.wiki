@@ -35,5 +35,5 @@ Las reuniones se celebran **semanalmente los lunes** en los laboratorios.
 
 ## Decisiones técnicas
 
-- [[Decisiones \| Base de Datos]]
-- [[Decisiones \| Extras]]
+- [[Decisión Base de datos \| Base de Datos]]
+- [[Decisión Extras \| Extras]]
