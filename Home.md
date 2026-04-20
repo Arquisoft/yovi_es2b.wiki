@@ -35,6 +35,7 @@ Las reuniones se celebran **semanalmente los lunes** en los laboratorios.
 | [Acta 11](https://github.com/Arquisoft/yovi_es2b/wiki/Acta-11-%7C-20-04-2026) | 20/04/2026 | 3 | 2 | 1 |
 
 </div>
+
 ---
 
 ## Decisiones técnicas
