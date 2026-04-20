@@ -1,5 +1,3 @@
-# Bienvenido al wiki de yovi_es2b
-
 > Reuniones del equipo 2b para el juego YOVI de ASW
 
 ---
