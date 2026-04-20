@@ -6,7 +6,7 @@
 
 | Miembro | Rol |
 |---|---|
-| Iyán Iglesias Ibaseta | UO302334 |
+| Iyán Iglesias | UO302334 |
 | Jimena Vázquez | UO301668 |
 | Sara Naredo | UO300563 |
 
