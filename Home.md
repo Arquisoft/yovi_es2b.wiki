@@ -2,17 +2,23 @@
 
 ## Equipo
 
+<div align="center">
+
 | Miembro | Rol |
 |---|---|
 | Iyán Iglesias Ibaseta | UO302334 |
 | Jimena Vázquez | UO301668 |
 | Sara Naredo | UO300563 |
 
+</div>
+
 ---
 
 ## Reuniones
 
 Las reuniones se celebran **semanalmente los lunes** en los laboratorios.
+
+<div align="center">
 
 | Acta | Fecha | Asistentes | Issues creadas | Issues cerradas |
 |---|---|:---:|:---:|:---:|
@@ -28,6 +34,7 @@ Las reuniones se celebran **semanalmente los lunes** en los laboratorios.
 | [Acta 10](https://github.com/Arquisoft/yovi_es2b/wiki/Acta-10-%7C-13-04-2026) | 13/04/2026 | 3 | 6 | 2 |
 | [Acta 11](https://github.com/Arquisoft/yovi_es2b/wiki/Acta-11-%7C-20-04-2026) | 20/04/2026 | 3 | 2 | 1 |
 
+</div>
 ---
 
 ## Decisiones técnicas
