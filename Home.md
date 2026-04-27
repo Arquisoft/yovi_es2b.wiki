@@ -33,6 +33,7 @@ Las reuniones se celebran **semanalmente los lunes** en los laboratorios.
 | [Acta 9](https://github.com/Arquisoft/yovi_es2b/wiki/Acta-09-%7C-06-04-2026) | 06/04/2026 | 3 | 2 | 5 |
 | [Acta 10](https://github.com/Arquisoft/yovi_es2b/wiki/Acta-10-%7C-13-04-2026) | 13/04/2026 | 3 | 6 | 2 |
 | [Acta 11](https://github.com/Arquisoft/yovi_es2b/wiki/Acta-11-%7C-20-04-2026) | 20/04/2026 | 3 | 2 | 1 |
+| [Acta 12](https://github.com/Arquisoft/yovi_es2b/wiki/Acta-12-%7C-20-04-2026) | 27/04/2026 | 3 | 6 | 10 |
 
 </div>
 
